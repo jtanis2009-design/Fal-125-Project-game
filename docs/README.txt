@@ -1,6 +1,11 @@
-FAL-125 README. Current version: v309 (file fal125_battle_prototype-v309.html, needs the img folder next to it). Newest entries first.
+FAL-125 README. Current version: v310 (file fal125_battle_prototype-v310.html, needs the img folder next to it). Newest entries first.
 Folders: docs (this file, ROADMAP, Needed, TEST_LAB, design notes), tools (headless test and audit scripts, see TEST_LAB.txt), data (FAL125_Character_Book.xlsx), sprites.
 Read docs/Needed.txt every time a playable character is added. docs/ROADMAP.txt holds only what is still to build.
+
+V310 (NEW SPRITES FOR FELO DE SE, AND POSES FOR LYCION'S RAGE FORM)
+- Felo de se: the half white, half red face with the huge red grin, the wild black hair and the yellow hoodie with the sun-eye badge, with an attack (spinning with a dark slash, his red eye glowing) and a knocked-out picture (sitting slumped, face cracked, eyes gone grey). The old picture is kept as the free skin "Previous Sprite".
+- Lycion's Rage Form now has its own attack picture (the flaming skull punching) and knocked-out picture (the cracked skull falling apart). They show only while he is in Rage Form; with the mask on he keeps his normal poses. His Rage Form pictures are also loaded early now, so the change into Rage Form never flashes a blank or drawn picture.
+- The Rage Form sheet had a black background and the words ATTACK / DEATH: both were cut off, and the black gaps between the flames and the sparks were made see-through. The dark inside of the skull's mouth was kept. Looks only. Search "V310".
 
 V309 (NEW SPRITES FOR REFLUX, EYIANIX AND CONQUER)
 - Reflux: the grinning vampire with the green-and-red mane and thorny green tentacles, with an attack picture and a knocked-out picture (lying flat in the dust). On the sheet the labels NEUTRAL and ATTACK were swapped: the crouched picture with the claw forward is now his ATTACK, the standing one with the tentacles spread is his normal picture.

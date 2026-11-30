@@ -26190,6 +26190,16 @@ EMBED.eyianix_atk="img/eyianix_atk.webp"; EMBED.eyianix_ko="img/eyianix_ko.webp"
 EMBED_SKIN.conquer_classic = 'img/conquer_previous.webp';
 EMBED.conquer_atk="img/conquer_atk.webp"; EMBED.conquer_ko="img/conquer_ko.webp";
 ['reflux', 'eyianix', 'conquer'].forEach(k => { try { if (SKINS[k] && EMBED_SKIN[k + '_classic'] && !SKINS[k].some(x => x.id === 'classic')) SKINS[k].unshift({ id:'classic', name:'Previous Sprite', cost:0, art:k + '_classic' }); } catch (e) {} });
+/* V310: the author's new Gemini sprites: Felo de se (idle + attack + knocked out; the old picture stays as the free skin "Previous Sprite") and attack + knocked-out
+   pictures for Lycion's Rage Form (the pose code looks up the sprite on screen, so lycion_rage_atk / lycion_rage_ko are used while he is in Rage Form). */
+EMBED_SKIN.felodese_classic = 'img/felodese_previous.webp';
+EMBED.felodese_atk="img/felodese_atk.webp"; EMBED.felodese_ko="img/felodese_ko.webp";
+EMBED.lycion_rage_atk="img/lycion_rage_atk.webp"; EMBED.lycion_rage_ko="img/lycion_rage_ko.webp";
+['felodese'].forEach(k => { try { if (SKINS[k] && EMBED_SKIN[k + '_classic'] && !SKINS[k].some(x => x.id === 'classic')) SKINS[k].unshift({ id:'classic', name:'Previous Sprite', cost:0, art:k + '_classic' }); } catch (e) {} });
+try {   /* V310: Lycion's Rage Form pictures are fetched early too (at each wave start, when Lycion is on the field), so they never flash empty */
+  const _swV310 = startWave;
+  startWave = function () { const r = _swV310.apply(this, arguments); try { if (party.some(u => u.key === 'lycion') && window.artWarm) artWarm(['lycion_rage', 'lycion_rage_atk', 'lycion_rage_ko']); } catch (e) {} return r; };
+} catch (e) {}
 /* ===== V268: ATTACK POSES AND KNOCKED-OUT POSES. A fighter can have two extra sprites: <key>_atk (shown for a moment whenever it hits something) and
    <key>_ko (shown while it is down). First four: Rainbow Ripper, Ixis, Gloom and Ano (the author's Gemini sprites; their idle sprites were replaced too).
    To give any fighter poses: add sprites/<key>_atk.png and sprites/<key>_ko.png and the matching EMBED.<key>_atk / EMBED.<key>_ko lines. Nothing else.
