@@ -1,6 +1,12 @@
-FAL-125 README. Current version: v311 (file fal125_battle_prototype-v311.html, needs the img folder next to it). Newest entries first.
+FAL-125 README. Current version: v312 (file fal125_battle_prototype-v312.html, needs the img folder next to it). Newest entries first.
 Folders: docs (this file, ROADMAP, Needed, TEST_LAB, design notes), tools (headless test and audit scripts, see TEST_LAB.txt), data (FAL125_Character_Book.xlsx), sprites.
 Read docs/Needed.txt every time a playable character is added. docs/ROADMAP.txt holds only what is still to build.
+
+V312 (NEW PICTURES FOR CLOWN.X25 AND HIS TWO MINI FORMS)
+- Clown.x25 (fused) gets an ATTACK picture (lunging with both claws, slash marks around him). As you asked, no knocked-out picture: when he falls he comes apart instead.
+- His two mini forms (after Come Apart, and the free skins "Mini: Armored Half" and "Mini: Doll") have new normal pictures: the ghostly half with the swirl eyes and the striped torn dress, and the doll in the dark suit with the bow tie and one swirl eye.
+- Both mini forms also got an attack picture (I picked the half's flying claw swipe and the doll's lunging swipe) and a knocked-out picture (the half fading away, the doll flat on its back). The word "KO" was cut off.
+- The doll enemy in Clown's Massacre uses the new doll pictures too. The old mini pictures are kept as files. Looks only. Search "V312".
 
 V311 (NEW SPRITES FOR ENVIVAL)
 - Envival: the patched grey bear head with the black eye patch, the orange eye and the stitched grin, orange bat wings, the torn red shirt with the smiley badge, and the patchwork blue and pink legs, with an attack picture (claws out, a swipe) and a knocked-out picture (fallen on his side, an X stitched over his eye).

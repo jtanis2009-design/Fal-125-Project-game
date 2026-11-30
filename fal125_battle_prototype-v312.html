@@ -26200,6 +26200,20 @@ EMBED.lycion_rage_atk="img/lycion_rage_atk.webp"; EMBED.lycion_rage_ko="img/lyci
 EMBED_SKIN.envival_classic = 'img/envival_previous.webp';
 EMBED.envival_atk="img/envival_atk.webp"; EMBED.envival_ko="img/envival_ko.webp";
 ['envival'].forEach(k => { try { if (SKINS[k] && EMBED_SKIN[k + '_classic'] && !SKINS[k].some(x => x.id === 'classic')) SKINS[k].unshift({ id:'classic', name:'Previous Sprite', cost:0, art:k + '_classic' }); } catch (e) {} });
+/* V312: the author's new Gemini pictures for Clown.x25. The fused fighter gets an ATTACK picture only (no knocked-out picture: when he falls he
+   comes apart instead). His two mini forms (the half and the doll, after Come Apart, and the free "Mini" skins) get new normal, attack and
+   knocked-out pictures. The mini forms are now drawn as their own sprite (clownx25_half / clownx25_doll) so their poses work.
+   The Clown's Massacre doll enemy uses the new doll pictures too. The old mini pictures are kept as img/skin_clownx25_*_previous.webp. */
+EMBED.clownx25_atk="img/clownx25_atk.webp";
+['half', 'doll'].forEach(m => { const k = 'clownx25_' + m; EMBED[k] = 'img/' + k + '.webp'; EMBED[k + '_atk'] = 'img/' + k + '_atk.webp'; EMBED[k + '_ko'] = 'img/' + k + '_ko.webp'; EMBED_SKIN[k] = EMBED[k]; });
+EMBED.clown_x25doll = EMBED.clownx25_doll; EMBED.clown_x25doll_atk = EMBED.clownx25_doll_atk; EMBED.clown_x25doll_ko = EMBED.clownx25_doll_ko;
+try {
+  const _msV312 = makeSprite;
+  makeSprite = function (key, ov) {
+    try { if (key === 'clownx25' && ov && (ov.art === 'clownx25_half' || ov.art === 'clownx25_doll')) return _msV312.call(this, ov.art, null); } catch (e) {}
+    return _msV312.apply(this, arguments);
+  };
+} catch (e) {}
 try {   /* V310: Lycion's Rage Form pictures are fetched early too (at each wave start, when Lycion is on the field), so they never flash empty */
   const _swV310 = startWave;
   startWave = function () { const r = _swV310.apply(this, arguments); try { if (party.some(u => u.key === 'lycion') && window.artWarm) artWarm(['lycion_rage', 'lycion_rage_atk', 'lycion_rage_ko']); } catch (e) {} return r; };
