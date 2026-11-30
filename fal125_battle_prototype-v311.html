@@ -26196,6 +26196,10 @@ EMBED_SKIN.felodese_classic = 'img/felodese_previous.webp';
 EMBED.felodese_atk="img/felodese_atk.webp"; EMBED.felodese_ko="img/felodese_ko.webp";
 EMBED.lycion_rage_atk="img/lycion_rage_atk.webp"; EMBED.lycion_rage_ko="img/lycion_rage_ko.webp";
 ['felodese'].forEach(k => { try { if (SKINS[k] && EMBED_SKIN[k + '_classic'] && !SKINS[k].some(x => x.id === 'classic')) SKINS[k].unshift({ id:'classic', name:'Previous Sprite', cost:0, art:k + '_classic' }); } catch (e) {} });
+/* V311: the author's new Gemini sprite for Envival (idle + attack + knocked out); the old picture stays as the free skin "Previous Sprite". */
+EMBED_SKIN.envival_classic = 'img/envival_previous.webp';
+EMBED.envival_atk="img/envival_atk.webp"; EMBED.envival_ko="img/envival_ko.webp";
+['envival'].forEach(k => { try { if (SKINS[k] && EMBED_SKIN[k + '_classic'] && !SKINS[k].some(x => x.id === 'classic')) SKINS[k].unshift({ id:'classic', name:'Previous Sprite', cost:0, art:k + '_classic' }); } catch (e) {} });
 try {   /* V310: Lycion's Rage Form pictures are fetched early too (at each wave start, when Lycion is on the field), so they never flash empty */
   const _swV310 = startWave;
   startWave = function () { const r = _swV310.apply(this, arguments); try { if (party.some(u => u.key === 'lycion') && window.artWarm) artWarm(['lycion_rage', 'lycion_rage_atk', 'lycion_rage_ko']); } catch (e) {} return r; };

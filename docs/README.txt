@@ -1,6 +1,10 @@
-FAL-125 README. Current version: v310 (file fal125_battle_prototype-v310.html, needs the img folder next to it). Newest entries first.
+FAL-125 README. Current version: v311 (file fal125_battle_prototype-v311.html, needs the img folder next to it). Newest entries first.
 Folders: docs (this file, ROADMAP, Needed, TEST_LAB, design notes), tools (headless test and audit scripts, see TEST_LAB.txt), data (FAL125_Character_Book.xlsx), sprites.
 Read docs/Needed.txt every time a playable character is added. docs/ROADMAP.txt holds only what is still to build.
+
+V311 (NEW SPRITES FOR ENVIVAL)
+- Envival: the patched grey bear head with the black eye patch, the orange eye and the stitched grin, orange bat wings, the torn red shirt with the smiley badge, and the patchwork blue and pink legs, with an attack picture (claws out, a swipe) and a knocked-out picture (fallen on his side, an X stitched over his eye).
+- The white trapped between his wing and his head was made see-through. The old picture is kept as the free skin "Previous Sprite". Looks only. Search "V311".
 
 V310 (NEW SPRITES FOR FELO DE SE, AND POSES FOR LYCION'S RAGE FORM)
 - Felo de se: the half white, half red face with the huge red grin, the wild black hair and the yellow hoodie with the sun-eye badge, with an attack (spinning with a dark slash, his red eye glowing) and a knocked-out picture (sitting slumped, face cracked, eyes gone grey). The old picture is kept as the free skin "Previous Sprite".
