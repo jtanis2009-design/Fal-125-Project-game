@@ -1,6 +1,13 @@
-FAL-125 README. Current version: v308 (file fal125_battle_prototype-v308.html, needs the img folder next to it). Newest entries first.
+FAL-125 README. Current version: v309 (file fal125_battle_prototype-v309.html, needs the img folder next to it). Newest entries first.
 Folders: docs (this file, ROADMAP, Needed, TEST_LAB, design notes), tools (headless test and audit scripts, see TEST_LAB.txt), data (FAL125_Character_Book.xlsx), sprites.
 Read docs/Needed.txt every time a playable character is added. docs/ROADMAP.txt holds only what is still to build.
+
+V309 (NEW SPRITES FOR REFLUX, EYIANIX AND CONQUER)
+- Reflux: the grinning vampire with the green-and-red mane and thorny green tentacles, with an attack picture and a knocked-out picture (lying flat in the dust). On the sheet the labels NEUTRAL and ATTACK were swapped: the crouched picture with the claw forward is now his ATTACK, the standing one with the tentacles spread is his normal picture.
+- Eyianix: the blue furry grin with the floating eyes, with an attack (eyes swirling around a big swipe) and a knocked-out picture (falling apart under his eyes).
+- Conquer: the bandaged head with the purple eye and the needle-tooth mask on a shaggy fur body, with an attack and a knocked-out picture.
+- The white trapped between Reflux's tentacles was made see-through. Eyianix's white floating eyes and the teeth are part of the drawings and were kept.
+- Reflux's and Conquer's descriptions now match the new looks. The old pictures are kept as the free skin "Previous Sprite". Looks only. Search "V309".
 
 V308 (FLICK'S ATTACK FACES LEFT)
 - As you asked, Flick's attack picture is flipped: the open mouth and the slashing claw now face LEFT. Looks only. Search "V308".
