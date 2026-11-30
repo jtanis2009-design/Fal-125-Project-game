@@ -26206,11 +26206,26 @@ EMBED.envival_atk="img/envival_atk.webp"; EMBED.envival_ko="img/envival_ko.webp"
    The Clown's Massacre doll enemy uses the new doll pictures too. The old mini pictures are kept as img/skin_clownx25_*_previous.webp. */
 EMBED.clownx25_atk="img/clownx25_atk.webp";
 ['half', 'doll'].forEach(m => { const k = 'clownx25_' + m; EMBED[k] = 'img/' + k + '.webp'; EMBED[k + '_atk'] = 'img/' + k + '_atk.webp'; EMBED[k + '_ko'] = 'img/' + k + '_ko.webp'; EMBED_SKIN[k] = EMBED[k]; });
-EMBED.clown_x25doll = EMBED.clownx25_doll; EMBED.clown_x25doll_atk = EMBED.clownx25_doll_atk; EMBED.clown_x25doll_ko = EMBED.clownx25_doll_ko;
+EMBED.clown_x25doll = EMBED.clownx25_half; EMBED.clown_x25doll_atk = EMBED.clownx25_half_atk; EMBED.clown_x25doll_ko = EMBED.clownx25_half_ko;   /* V313: the suited clown */
 try {
   const _msV312 = makeSprite;
   makeSprite = function (key, ov) {
     try { if (key === 'clownx25' && ov && (ov.art === 'clownx25_half' || ov.art === 'clownx25_doll')) return _msV312.call(this, ov.art, null); } catch (e) {}
+/* V313: the author named the two mini forms Clown.x25.1 and Clown.x25.2. Clown.x25.1 is the MAIN one: the suited clown with the bow tie
+   (it is the one that stays up after Come Apart, sprite key clownx25_half). Clown.x25.2 is the ghostly one in the striped torn dress that steps
+   out beside it (sprite key clownx25_doll). The suited clown's attack picture is the one the author picked. */
+try {
+  SKINS.clownx25.forEach(x => { if (x.id === 'minihalf') x.name = 'Mini: Clown.x25.1'; if (x.id === 'minidoll') x.name = 'Mini: Clown.x25.2'; });
+  const setNm = (u, n) => { u.name = n; try { const nm = u.el && u.el.querySelector('.nm'); if (nm && nm.firstChild) nm.firstChild.nodeValue = n; } catch (e) {} };
+  const _caV313 = cxComeApart;
+  cxComeApart = function (u) {
+    const r = _caV313.apply(this, arguments);
+    try { if (r) { u.cxName0 = u.cxName0 || u.name; setNm(u, 'Clown.x25.1'); const d = party.filter(p => p.cxDoll && p.owner === u).pop(); if (d) setNm(d, 'Clown.x25.2'); } } catch (e) {}
+    return r;
+  };
+  const _raV313 = cxRestoreArmor;
+  cxRestoreArmor = function (u) { const r = _raV313.apply(this, arguments); try { if (u.cxName0) { setNm(u, u.cxName0); delete u.cxName0; } } catch (e) {} return r; };
+} catch (e) {}
     return _msV312.apply(this, arguments);
   };
 } catch (e) {}

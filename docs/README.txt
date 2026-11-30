@@ -1,6 +1,12 @@
-FAL-125 README. Current version: v312 (file fal125_battle_prototype-v312.html, needs the img folder next to it). Newest entries first.
+FAL-125 README. Current version: v313 (file fal125_battle_prototype-v313.html, needs the img folder next to it). Newest entries first.
 Folders: docs (this file, ROADMAP, Needed, TEST_LAB, design notes), tools (headless test and audit scripts, see TEST_LAB.txt), data (FAL125_Character_Book.xlsx), sprites.
 Read docs/Needed.txt every time a playable character is added. docs/ROADMAP.txt holds only what is still to build.
+
+V313 (CLOWN.X25.1 AND CLOWN.X25.2)
+- The two mini forms are now called Clown.x25.1 and Clown.x25.2 (in battle and in the free skins "Mini: Clown.x25.1" / "Mini: Clown.x25.2").
+- Clown.x25.1 is the main one: the suited clown with the bow tie. When Clown.x25 comes apart, he is the one who stays up (Taunt, +DEF). His attack picture is the one you picked (standing, swiping with a bloody claw).
+- Clown.x25.2 is the ghostly one in the striped torn dress that steps out beside him.
+- When the wave ends and he is put back together, his name goes back to Clown.x25. Looks and names only. Search "V313".
 
 V312 (NEW PICTURES FOR CLOWN.X25 AND HIS TWO MINI FORMS)
 - Clown.x25 (fused) gets an ATTACK picture (lunging with both claws, slash marks around him). As you asked, no knocked-out picture: when he falls he comes apart instead.
